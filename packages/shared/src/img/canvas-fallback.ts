@@ -99,7 +99,11 @@ export class CanvasImage {
    */
   static async new_from_byteslice(bytes: Uint8Array): Promise<CanvasImage> {
     return new Promise((resolve, reject) => {
-      const blob = new Blob([bytes], { type: 'image/png' });
+      // Cast ArrayBufferLike → ArrayBuffer for TS 5.x strict mode
+      // (Uint8Array.buffer can be SharedArrayBuffer which Blob doesn't accept).
+      const blob = new Blob([bytes.buffer as ArrayBuffer], {
+        type: 'image/png',
+      });
       const url = URL.createObjectURL(blob);
       const img = new Image();
 
