@@ -30,11 +30,9 @@ export const Logo = ({ hideLogo = false }: { hideLogo?: boolean }) => {
   const logoSrc = isDarkMode ? LogoUrlDark : LogoUrlLight;
 
   return (
-    <div className="logo">
-      <a href="/" target="_blank" rel="noreferrer">
-        <img alt="AutoTest Platform Logo" src={logoSrc} />
-      </a>
+    <a className="logo" href="/" target="_blank" rel="noreferrer">
+      <img className="logo-mark" alt="AutoTest Platform Logo" src={logoSrc} />
       <span className="logo-text">AutoTest Platform</span>
-    </div>
+    </a>
   );
 };

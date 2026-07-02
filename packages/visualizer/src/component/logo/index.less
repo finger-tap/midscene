@@ -1,8 +1,43 @@
-.logo img {
-  height: 30px;
-  line-height: 30px;
-  vertical-align: baseline;
-  vertical-align: -webkit-baseline-middle;
+// AutoTest Platform brand mark + wordmark in the report header.
+//
+// Layout: inline-flex row, vertically centered. The mark (img) and wordmark
+// (text) sit on the same baseline; the mark keeps its 200×200 viewBox aspect
+// ratio so it does not stretch.
+
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  line-height: 1;
+  color: var(--logo-text, rgba(0, 0, 0, 0.88));
+  text-decoration: none;
+  user-select: none;
+  white-space: nowrap;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.logo-mark {
+  display: block;
+  // Mark is the tallest element; wordmark scales to it via flex baseline.
+  // 28px keeps the mark visually proportional to a 16px wordmark
+  // (28 / 16 ≈ 1.75× — classic mark-to-wordmark ratio for product headers).
+  height: 28px;
+  width: auto;
+  flex: 0 0 auto;
+}
+
+.logo-text {
+  // Match the mark's optical height so they sit on the same baseline.
+  // 16px / weight 600 pairs cleanly with a 28px mark.
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: 0.2px;
+  line-height: 1;
+  color: inherit;
+}
+
+[data-theme='dark'] .logo {
+  --logo-text: rgba(255, 255, 255, 0.92);
 }
 
 // Sidebar brand mark (PNG, sits next to the SVG mark in the report header).

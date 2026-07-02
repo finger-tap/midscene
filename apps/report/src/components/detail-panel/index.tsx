@@ -95,7 +95,10 @@ async function downloadMarkdownZip(
   }
 
   const zipped = zipSync(files);
-  const blob = new Blob([zipped], { type: 'application/zip' });
+  // Re-wrap into a fresh Uint8Array backed by a plain ArrayBuffer so the
+  // result satisfies Blob's BlobPart constraint (Uint8Array<ArrayBufferLike>
+  // widens to SharedArrayBuffer under stricter TS lib.dom typings).
+  const blob = new Blob([new Uint8Array(zipped)], { type: 'application/zip' });
   const url = URL.createObjectURL(blob);
   const a = document.createElement('a');
   a.href = url;
