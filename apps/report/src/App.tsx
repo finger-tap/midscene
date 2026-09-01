@@ -704,7 +704,7 @@ export function App() {
         }}
       >
         <Alert
-          message="Midscene.js - Error"
+          message="AutoTest Platform - Error"
           description={error}
           type="error"
           showIcon

@@ -22,7 +22,6 @@ export default defineConfig({
         externals: ['node-mac-permissions'],
       },
       dts: {
-        bundle: true,
         distPath: 'dist/types',
       },
       format: 'esm',
