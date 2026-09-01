@@ -26,6 +26,9 @@ importers:
       '@jsdevtools/version-bump-prompt':
         specifier: 6.1.0
         version: 6.1.0
+      '@microsoft/api-extractor':
+        specifier: 7.58.9
+        version: 7.58.9(@types/node@18.19.130)
       '@rsbuild/plugin-type-check':
         specifier: ^1.3.2
         version: 1.3.2(@rsbuild/core@1.6.15)(@rspack/core@1.6.8)(typescript@5.8.3)
@@ -491,16 +494,16 @@ importers:
     devDependencies:
       '@rspress/core':
         specifier: 2.0.18
-        version: 2.0.18(@rspack/core@2.1.6(@swc/helpers@0.5.23))(@types/mdast@4.0.4)(@types/react@19.1.5)(core-js@3.47.0)(micromark-util-types@2.0.2)(micromark@4.0.2)
+        version: 2.0.18(@rspack/core@2.1.6)(@types/mdast@4.0.4)(@types/react@19.1.5)(core-js@3.47.0)(micromark-util-types@2.0.2)(micromark@4.0.2)
       '@rspress/plugin-client-redirects':
         specifier: 2.0.18
-        version: 2.0.18(@rspress/core@2.0.18(@rspack/core@2.1.6(@swc/helpers@0.5.23))(@types/mdast@4.0.4)(@types/react@19.1.5)(core-js@3.47.0)(micromark-util-types@2.0.2)(micromark@4.0.2))
+        version: 2.0.18(@rspress/core@2.0.18(@rspack/core@2.1.6)(@types/mdast@4.0.4)(@types/react@19.1.5)(core-js@3.47.0)(micromark-util-types@2.0.2)(micromark@4.0.2))
       '@rspress/plugin-llms':
         specifier: 2.0.18
-        version: 2.0.18(@rspress/core@2.0.18(@rspack/core@2.1.6(@swc/helpers@0.5.23))(@types/mdast@4.0.4)(@types/react@19.1.5)(core-js@3.47.0)(micromark-util-types@2.0.2)(micromark@4.0.2))
+        version: 2.0.18(@rspress/core@2.0.18(@rspack/core@2.1.6)(@types/mdast@4.0.4)(@types/react@19.1.5)(core-js@3.47.0)(micromark-util-types@2.0.2)(micromark@4.0.2))
       '@rspress/plugin-sitemap':
         specifier: 2.0.18
-        version: 2.0.18(@rspress/core@2.0.18(@rspack/core@2.1.6(@swc/helpers@0.5.23))(@types/mdast@4.0.4)(@types/react@19.1.5)(core-js@3.47.0)(micromark-util-types@2.0.2)(micromark@4.0.2))
+        version: 2.0.18(@rspress/core@2.0.18(@rspack/core@2.1.6)(@types/mdast@4.0.4)(@types/react@19.1.5)(core-js@3.47.0)(micromark-util-types@2.0.2)(micromark@4.0.2))
       '@rstest/core':
         specifier: 0.11.5
         version: 0.11.5(core-js@3.47.0)(jsdom@29.0.2)
@@ -690,7 +693,7 @@ importers:
         version: link:../playground
       '@rslib/core':
         specifier: ^0.18.3
-        version: 0.18.3(@microsoft/api-extractor@7.52.10(@types/node@18.19.62))(typescript@5.8.3)
+        version: 0.18.3(@microsoft/api-extractor@7.58.9(@types/node@18.19.62))(typescript@5.8.3)
       '@rstest/core':
         specifier: 0.11.5
         version: 0.11.5(core-js@3.47.0)(jsdom@29.0.2)
@@ -760,7 +763,7 @@ importers:
     devDependencies:
       '@rslib/core':
         specifier: ^0.18.3
-        version: 0.18.3(@microsoft/api-extractor@7.52.10(@types/node@18.19.62))(typescript@5.8.3)
+        version: 0.18.3(@microsoft/api-extractor@7.58.9(@types/node@18.19.62))(typescript@5.8.3)
       '@rstest/core':
         specifier: 0.11.5
         version: 0.11.5(core-js@3.47.0)(jsdom@29.0.2)
@@ -815,7 +818,7 @@ importers:
     devDependencies:
       '@rslib/core':
         specifier: ^0.18.3
-        version: 0.18.3(@microsoft/api-extractor@7.52.10(@types/node@18.19.62))(typescript@5.8.3)
+        version: 0.18.3(@microsoft/api-extractor@7.58.9(@types/node@18.19.62))(typescript@5.8.3)
       '@types/js-yaml':
         specifier: 4.0.9
         version: 4.0.9
@@ -886,7 +889,7 @@ importers:
     devDependencies:
       '@rslib/core':
         specifier: ^0.18.3
-        version: 0.18.3(@microsoft/api-extractor@7.52.10(@types/node@18.19.118))(typescript@5.8.3)
+        version: 0.18.3(@microsoft/api-extractor@7.58.9(@types/node@18.19.118))(typescript@5.8.3)
       '@rstest/core':
         specifier: 0.11.5
         version: 0.11.5(core-js@3.47.0)(jsdom@29.0.2)
@@ -914,7 +917,7 @@ importers:
     devDependencies:
       '@rslib/core':
         specifier: ^0.18.3
-        version: 0.18.3(@microsoft/api-extractor@7.52.10(@types/node@18.19.118))(typescript@5.8.3)
+        version: 0.18.3(@microsoft/api-extractor@7.58.9(@types/node@18.19.118))(typescript@5.8.3)
       '@types/node':
         specifier: ^18.0.0
         version: 18.19.118
@@ -930,7 +933,7 @@ importers:
     devDependencies:
       '@rslib/core':
         specifier: ^0.18.3
-        version: 0.18.3(@microsoft/api-extractor@7.52.10(@types/node@18.19.118))(typescript@5.8.3)
+        version: 0.18.3(@microsoft/api-extractor@7.58.9(@types/node@18.19.118))(typescript@5.8.3)
       '@types/node':
         specifier: ^18.0.0
         version: 18.19.118
@@ -964,7 +967,7 @@ importers:
     devDependencies:
       '@rslib/core':
         specifier: ^0.18.3
-        version: 0.18.3(@microsoft/api-extractor@7.52.10(@types/node@18.19.118))(typescript@5.8.3)
+        version: 0.18.3(@microsoft/api-extractor@7.58.9(@types/node@18.19.118))(typescript@5.8.3)
       '@rstest/core':
         specifier: 0.11.5
         version: 0.11.5(core-js@3.47.0)(jsdom@29.0.2)
@@ -989,7 +992,7 @@ importers:
     devDependencies:
       '@rslib/core':
         specifier: ^0.18.3
-        version: 0.18.3(@microsoft/api-extractor@7.52.10(@types/node@18.19.118))(typescript@5.8.3)
+        version: 0.18.3(@microsoft/api-extractor@7.58.9(@types/node@18.19.118))(typescript@5.8.3)
       '@types/node':
         specifier: ^18.0.0
         version: 18.19.118
@@ -1041,7 +1044,7 @@ importers:
     devDependencies:
       '@rslib/core':
         specifier: ^0.18.3
-        version: 0.18.3(@microsoft/api-extractor@7.52.10(@types/node@18.19.62))(typescript@5.8.3)
+        version: 0.18.3(@microsoft/api-extractor@7.58.9(@types/node@18.19.62))(typescript@5.8.3)
       '@types/js-yaml':
         specifier: 4.0.9
         version: 4.0.9
@@ -1090,7 +1093,7 @@ importers:
     devDependencies:
       '@rslib/core':
         specifier: ^0.18.3
-        version: 0.18.3(@microsoft/api-extractor@7.52.10(@types/node@18.19.118))(typescript@5.8.3)
+        version: 0.18.3(@microsoft/api-extractor@7.58.9(@types/node@18.19.118))(typescript@5.8.3)
       '@rstest/core':
         specifier: 0.11.5
         version: 0.11.5(core-js@3.47.0)(jsdom@29.0.2)
@@ -1115,7 +1118,7 @@ importers:
     devDependencies:
       '@rslib/core':
         specifier: ^0.18.3
-        version: 0.18.3(@microsoft/api-extractor@7.52.10(@types/node@18.19.118))(typescript@5.8.3)
+        version: 0.18.3(@microsoft/api-extractor@7.58.9(@types/node@18.19.118))(typescript@5.8.3)
       '@types/node':
         specifier: ^18.0.0
         version: 18.19.118
@@ -1146,7 +1149,7 @@ importers:
     devDependencies:
       '@rslib/core':
         specifier: ^0.18.3
-        version: 0.18.3(@microsoft/api-extractor@7.52.10(@types/node@18.19.118))(typescript@5.8.3)
+        version: 0.18.3(@microsoft/api-extractor@7.58.9(@types/node@18.19.118))(typescript@5.8.3)
       '@rstest/core':
         specifier: 0.11.5
         version: 0.11.5(core-js@3.47.0)(jsdom@29.0.2)
@@ -1174,7 +1177,7 @@ importers:
     devDependencies:
       '@rslib/core':
         specifier: ^0.18.3
-        version: 0.18.3(@microsoft/api-extractor@7.52.10(@types/node@18.19.118))(typescript@5.8.3)
+        version: 0.18.3(@microsoft/api-extractor@7.58.9(@types/node@18.19.118))(typescript@5.8.3)
       '@types/node':
         specifier: ^18.0.0
         version: 18.19.118
@@ -1208,7 +1211,7 @@ importers:
     devDependencies:
       '@rslib/core':
         specifier: ^0.18.3
-        version: 0.18.3(@microsoft/api-extractor@7.52.10(@types/node@18.19.118))(typescript@5.8.3)
+        version: 0.18.3(@microsoft/api-extractor@7.58.9(@types/node@18.19.118))(typescript@5.8.3)
       '@rstest/core':
         specifier: 0.11.5
         version: 0.11.5(core-js@3.47.0)(jsdom@29.0.2)
@@ -1269,7 +1272,7 @@ importers:
         version: 1.2.2(@rsbuild/core@2.1.8(core-js@3.47.0))(typescript@5.8.3)
       '@rslib/core':
         specifier: ^0.18.3
-        version: 0.18.3(@microsoft/api-extractor@7.52.10(@types/node@18.19.118))(typescript@5.8.3)
+        version: 0.18.3(@microsoft/api-extractor@7.58.9(@types/node@18.19.118))(typescript@5.8.3)
       '@rstest/core':
         specifier: 0.11.5
         version: 0.11.5(core-js@3.47.0)(jsdom@29.0.2)
@@ -1318,7 +1321,7 @@ importers:
         version: 1.4.1(@rsbuild/core@2.1.8(core-js@3.47.0))
       '@rslib/core':
         specifier: ^0.18.3
-        version: 0.18.3(@microsoft/api-extractor@7.52.10(@types/node@18.19.130))(typescript@5.8.3)
+        version: 0.18.3(@microsoft/api-extractor@7.58.9(@types/node@18.19.130))(typescript@5.8.3)
       '@types/react':
         specifier: ^18.3.1
         version: 18.3.23
@@ -1355,7 +1358,7 @@ importers:
     devDependencies:
       '@rslib/core':
         specifier: ^0.18.3
-        version: 0.18.3(@microsoft/api-extractor@7.52.10(@types/node@18.19.62))(typescript@5.8.3)
+        version: 0.18.3(@microsoft/api-extractor@7.58.9(@types/node@18.19.62))(typescript@5.8.3)
       '@rstest/core':
         specifier: 0.11.5
         version: 0.11.5(core-js@3.47.0)(jsdom@29.0.2)
@@ -1404,7 +1407,7 @@ importers:
         version: link:../web-integration
       '@rslib/core':
         specifier: ^0.18.3
-        version: 0.18.3(@microsoft/api-extractor@7.52.10(@types/node@18.19.130))(typescript@5.8.3)
+        version: 0.18.3(@microsoft/api-extractor@7.58.9(@types/node@18.19.130))(typescript@5.8.3)
       '@types/js-yaml':
         specifier: 4.0.9
         version: 4.0.9
@@ -1462,7 +1465,7 @@ importers:
         version: 1.2.2(@rsbuild/core@2.1.8(core-js@3.47.0))(typescript@5.8.3)
       '@rslib/core':
         specifier: ^0.18.3
-        version: 0.18.3(@microsoft/api-extractor@7.52.10(@types/node@18.19.62))(typescript@5.8.3)
+        version: 0.18.3(@microsoft/api-extractor@7.58.9(@types/node@18.19.62))(typescript@5.8.3)
       '@rstest/core':
         specifier: 0.11.5
         version: 0.11.5(core-js@3.47.0)(jsdom@29.0.2)
@@ -1553,7 +1556,7 @@ importers:
         version: 1.58.1
       '@rslib/core':
         specifier: ^0.18.3
-        version: 0.18.3(@microsoft/api-extractor@7.52.10(@types/node@18.19.62))(typescript@5.8.3)
+        version: 0.18.3(@microsoft/api-extractor@7.58.9(@types/node@18.19.62))(typescript@5.8.3)
       '@rstest/core':
         specifier: 0.11.5
         version: 0.11.5(core-js@3.47.0)(jsdom@29.0.2)
@@ -1608,7 +1611,7 @@ importers:
     devDependencies:
       '@rslib/core':
         specifier: ^0.18.3
-        version: 0.18.3(@microsoft/api-extractor@7.52.10(@types/node@18.19.118))(typescript@5.8.3)
+        version: 0.18.3(@microsoft/api-extractor@7.58.9(@types/node@18.19.118))(typescript@5.8.3)
       '@rstest/core':
         specifier: 0.11.5
         version: 0.11.5(core-js@3.47.0)(jsdom@29.0.2)
@@ -3324,18 +3327,18 @@ packages:
       '@types/react': '>=16'
       react: '>=16'
 
-  '@microsoft/api-extractor-model@7.30.7':
-    resolution: {integrity: sha512-TBbmSI2/BHpfR9YhQA7nH0nqVmGgJ0xH0Ex4D99/qBDAUpnhA2oikGmdXanbw9AWWY/ExBYIpkmY8dBHdla3YQ==}
+  '@microsoft/api-extractor-model@7.33.8':
+    resolution: {integrity: sha512-aIcoQggPyer3B6Ze3usz0YWC/oBwUHfRH5ETUsr+oT2BRA6SfTJl7IKPcPZkX4UR+PohowzW4uMxsvjrn8vm+w==}
 
-  '@microsoft/api-extractor@7.52.10':
-    resolution: {integrity: sha512-LhKytJM5ZJkbHQVfW/3o747rZUNs/MGg6j/wt/9qwwqEOfvUDTYXXxIBuMgrRXhJ528p41iyz4zjBVHZU74Odg==}
+  '@microsoft/api-extractor@7.58.9':
+    resolution: {integrity: sha512-S2UF4yza5GoxCmf7hJQNxJNZN9ltOVuOQv8Dy+Z21aol5ERoBNMdWcQHm4MJMPPItW4H/4rZD906iaf4mUojJA==}
     hasBin: true
 
-  '@microsoft/tsdoc-config@0.17.1':
-    resolution: {integrity: sha512-UtjIFe0C6oYgTnad4q1QP4qXwLhe6tIpNTRStJ2RZEPIkqQPREAwE5spzVxsdn9UaEMUqhh0AqSx3X4nWAKXWw==}
+  '@microsoft/tsdoc-config@0.18.1':
+    resolution: {integrity: sha512-9brPoVdfN9k9g0dcWkFeA7IH9bbcttzDJlXvkf8b2OBzd5MueR1V2wkKBL0abn0otvmkHJC6aapBOTJDDeMCZg==}
 
-  '@microsoft/tsdoc@0.15.1':
-    resolution: {integrity: sha512-4aErSrCR/On/e5G2hDP0wjooqDdauzEbIq8hIkIe5pXV0rtWJZvdCEKL0ykZxex+IxIwBp0eGeV48hQN07dXtw==}
+  '@microsoft/tsdoc@0.16.0':
+    resolution: {integrity: sha512-xgAyonlVVS+q7Vc7qLW0UrJU7rSFcETRWsqdXZtjzRU8dF+6CkozTK4V4y1LwOX7j8r/vHphjDeMeGI4tNGeGA==}
 
   '@module-federation/error-codes@0.21.6':
     resolution: {integrity: sha512-MLJUCQ05KnoVl8xd6xs9a5g2/8U+eWmVxg7xiBMeR0+7OjdWUbHwcwgVFatRIwSZvFgKHfWEiI7wsU1q1XbTRQ==}
@@ -4051,27 +4054,35 @@ packages:
     peerDependencies:
       '@rstest/core': ^0.11.5
 
-  '@rushstack/node-core-library@5.14.0':
-    resolution: {integrity: sha512-eRong84/rwQUlATGFW3TMTYVyqL1vfW9Lf10PH+mVGfIb9HzU3h5AASNIw+axnBLjnD0n3rT5uQBwu9fvzATrg==}
+  '@rushstack/node-core-library@5.23.1':
+    resolution: {integrity: sha512-wlKmIKIYCKuCASbITvOxLZXepPbwXvrv7S6ig6XNWFchSyhL/E2txmVXspHY49Wu2dzf7nI27a2k/yV5BA3EiA==}
     peerDependencies:
       '@types/node': '*'
     peerDependenciesMeta:
       '@types/node':
         optional: true
 
-  '@rushstack/rig-package@0.5.3':
-    resolution: {integrity: sha512-olzSSjYrvCNxUFZowevC3uz8gvKr3WTpHQ7BkpjtRpA3wK+T0ybep/SRUMfr195gBzJm5gaXw0ZMgjIyHqJUow==}
-
-  '@rushstack/terminal@0.15.4':
-    resolution: {integrity: sha512-OQSThV0itlwVNHV6thoXiAYZlQh4Fgvie2CzxFABsbO2MWQsI4zOh3LRNigYSTrmS+ba2j0B3EObakPzf/x6Zg==}
+  '@rushstack/problem-matcher@0.2.1':
+    resolution: {integrity: sha512-gulfhBs6n+I5b7DvjKRfhMGyUejtSgOHTclF/eONr8hcgF1APEDjhxIsfdUYYMzC3rvLwGluqLjbwCFZ8nxrog==}
     peerDependencies:
       '@types/node': '*'
     peerDependenciesMeta:
       '@types/node':
         optional: true
 
-  '@rushstack/ts-command-line@5.0.2':
-    resolution: {integrity: sha512-+AkJDbu1GFMPIU8Sb7TLVXDv/Q7Mkvx+wAjEl8XiXVVq+p1FmWW6M3LYpJMmoHNckSofeMecgWg5lfMwNAAsEQ==}
+  '@rushstack/rig-package@0.7.3':
+    resolution: {integrity: sha512-aAA518n6wxxjCfnTAOjQnm7ngNE0FVHxHAw2pxKlIhxrMn0XQjGcXKF0oKWpjBgJOmsaJpVob/v+zr3zxgPWuA==}
+
+  '@rushstack/terminal@0.24.0':
+    resolution: {integrity: sha512-8ZQS4MMaGsv27EXCBiH7WMPkRZrffeDoIevs6z9TM5dzqiY6+Hn4evfK/G+gvgBTjfvfkHIZPQQmalmI2sM4TQ==}
+    peerDependencies:
+      '@types/node': '*'
+    peerDependenciesMeta:
+      '@types/node':
+        optional: true
+
+  '@rushstack/ts-command-line@5.3.10':
+    resolution: {integrity: sha512-fwI076HYknC0IrMXdY6UmjDv+PH7NHhNJX3/pY2UblSE5XrXgndXZPiOe/6ZtuFpn6DvVDVNhtkIzQ+Qu/MhVQ==}
 
   '@sec-ant/readable-stream@0.4.1':
     resolution: {integrity: sha512-831qok9r2t8AlxLko40y2ebgSDhenenCatLVeW/uBtnHPyhHOvG0C7TvfgecV+wHzIm5KUICgzmVpWS+IMEAeg==}
@@ -4833,12 +4844,6 @@ packages:
 
   ajv@6.12.6:
     resolution: {integrity: sha512-j3fVLgvTo527anyYyJOGTYJbG+vnnQYvE0m5mmkc1TK+nxAppkCLMIL0aZ4dblVCNoGShhm+kzE4ZUykBoMg4g==}
-
-  ajv@8.12.0:
-    resolution: {integrity: sha512-sRu1kpcO9yLtYxBKvqfTeh9KzZEwO3STyX1HT+4CaDzC6HpTGYhIhPIzj9XuKU7KYDwnaeh5hcOwjy1QuJzBPA==}
-
-  ajv@8.13.0:
-    resolution: {integrity: sha512-PRA911Blj99jR5RMeTunVbNXMF6Lp4vZXnk5GQjcnUWUTsrXtekg/pnmFFI2u/I36Y/2bITGS30GZCXei6uNkA==}
 
   ajv@8.17.1:
     resolution: {integrity: sha512-B/gBuNg5SiMTrPkC+A2+cW0RszwxYmn6VYxB/inlBStS5nx6xHIt/ehKRhIMhqusl7a8LjQoZnjCs5vhwxOQ1g==}
@@ -6103,6 +6108,10 @@ packages:
 
   devtools-protocol@0.0.1425554:
     resolution: {integrity: sha512-uRfxR6Nlzdzt0ihVIkV+sLztKgs7rgquY/Mhcv1YNCWDh5IZgl5mnn2aeEnW5stYTE0wwiF4RYVz8eMEpV1SEw==}
+
+  diff@8.0.4:
+    resolution: {integrity: sha512-DPi0FmjiSU5EvQV0++GFDOJ9ASQUVFh5kD+OzOnYdi7n3Wpm9hWWGfB/O2blfHcMVTL5WkQXSnRiK9makhrcnw==}
+    engines: {node: '>=0.3.1'}
 
   diffie-hellman@5.0.3:
     resolution: {integrity: sha512-kqag/Nl+f3GwyK25fhUMYj81BUOrZ9IuJsjIcDE5icNM9FJHAVm3VcUDxdLPoQtTuUylWm6ZIknYJwwaPxsUzg==}
@@ -8532,6 +8541,10 @@ packages:
     resolution: {integrity: sha512-IPZ167aShDZZUMdRk66cyQAW3qr0WzbHkPdMYa8bzZhlHhO3jALbKdxcaak7W9FfT2rZNpQuUu4Od7ILEpXSaw==}
     engines: {node: 20 || >=22}
 
+  minimatch@10.2.3:
+    resolution: {integrity: sha512-Rwi3pnapEqirPSbWbrZaa6N3nmqq4Xer/2XooiOKyV3q12ML06f7MOuc5DVH8ONZIFhwIYQ3yzPH4nt7iWHaTg==}
+    engines: {node: 18 || 20 || >=22}
+
   minimatch@10.2.5:
     resolution: {integrity: sha512-MULkVLfKGYDFYejP07QOurDLLQpcjk7Fw+7jXS2R2czRQzR56yHRveU5NDJEOviH+hETZKSkIk5c+T23GjFUMg==}
     engines: {node: 18 || 20 || >=22}
@@ -10281,11 +10294,6 @@ packages:
     engines: {node: '>=10'}
     hasBin: true
 
-  semver@7.5.4:
-    resolution: {integrity: sha512-1bCSESV6Pv+i21Hvpxp3Dx+pSD8lIPt8uVjRrxAUt/nbswYc+tK6Y2btiULjd4+fnq15PX+nqQDC7Oft7WkwcA==}
-    engines: {node: '>=10'}
-    hasBin: true
-
   semver@7.7.1:
     resolution: {integrity: sha512-hlq8tAfn0m/61p4BVRcPzIGr6LKiMwo4VM6dGi6pt4qcRkmNzTcWq6eCEjEh+qXjkMDvPlOFFSGwQjoEa6gyMA==}
     engines: {node: '>=10'}
@@ -10298,6 +10306,11 @@ packages:
 
   semver@7.7.3:
     resolution: {integrity: sha512-SdsKMrI9TdgjdweUSR9MweHA4EJ8YxHn8DFaDisvhVlUOe4BF1tLD7GAj0lIqWVl+dPb/rExr0Btby5loQm20Q==}
+    engines: {node: '>=10'}
+    hasBin: true
+
+  semver@7.7.4:
+    resolution: {integrity: sha512-vFKC2IEtQnVhpT78h1Yp8wzwrf8CM+MzKMHGJZfBtzhZNycRFnXsHk6E5TxIkkMsgNS7mdX3AGB7x2QM2di4lA==}
     engines: {node: '>=10'}
     hasBin: true
 
@@ -11089,13 +11102,13 @@ packages:
   typedarray@0.0.6:
     resolution: {integrity: sha512-/aCDEGatGvZ2BIk+HmLf4ifCJFwvKFNb9/JeZPMulfgFracn9QFcAf5GO8B/mweUjSoblS5In0cWhqpfs/5PQA==}
 
-  typescript@5.8.2:
-    resolution: {integrity: sha512-aJn6wq13/afZp/jT9QZmwEjDqqvSGp1VT5GVg+f/t6/oVyrgXM6BY1h9BRh/O5p3PlUPAe+WuiEZOmb/49RqoQ==}
+  typescript@5.8.3:
+    resolution: {integrity: sha512-p1diW6TqL9L07nNxvRMM7hMMw4c5XOo/1ibL4aAIGmSAt9slTE1Xgw5KWuof2uTOvCg9BY7ZRi+GaF+7sfgPeQ==}
     engines: {node: '>=14.17'}
     hasBin: true
 
-  typescript@5.8.3:
-    resolution: {integrity: sha512-p1diW6TqL9L07nNxvRMM7hMMw4c5XOo/1ibL4aAIGmSAt9slTE1Xgw5KWuof2uTOvCg9BY7ZRi+GaF+7sfgPeQ==}
+  typescript@5.9.3:
+    resolution: {integrity: sha512-jl1vZzPDinLr9eUt3J/t7V6FgNEw9QjvBPdysz9KfQDD41fQrC2Y4vKQdiaUpFT4bXlb1RHhLpp8wtm6M5TgSw==}
     engines: {node: '>=14.17'}
     hasBin: true
 
@@ -13765,100 +13778,96 @@ snapshots:
       '@types/react': 19.1.5
       react: 19.2.8
 
-  '@microsoft/api-extractor-model@7.30.7(@types/node@18.19.118)':
+  '@microsoft/api-extractor-model@7.33.8(@types/node@18.19.118)':
     dependencies:
-      '@microsoft/tsdoc': 0.15.1
-      '@microsoft/tsdoc-config': 0.17.1
-      '@rushstack/node-core-library': 5.14.0(@types/node@18.19.118)
+      '@microsoft/tsdoc': 0.16.0
+      '@microsoft/tsdoc-config': 0.18.1
+      '@rushstack/node-core-library': 5.23.1(@types/node@18.19.118)
     transitivePeerDependencies:
       - '@types/node'
     optional: true
 
-  '@microsoft/api-extractor-model@7.30.7(@types/node@18.19.130)':
+  '@microsoft/api-extractor-model@7.33.8(@types/node@18.19.130)':
     dependencies:
-      '@microsoft/tsdoc': 0.15.1
-      '@microsoft/tsdoc-config': 0.17.1
-      '@rushstack/node-core-library': 5.14.0(@types/node@18.19.130)
+      '@microsoft/tsdoc': 0.16.0
+      '@microsoft/tsdoc-config': 0.18.1
+      '@rushstack/node-core-library': 5.23.1(@types/node@18.19.130)
+    transitivePeerDependencies:
+      - '@types/node'
+
+  '@microsoft/api-extractor-model@7.33.8(@types/node@18.19.62)':
+    dependencies:
+      '@microsoft/tsdoc': 0.16.0
+      '@microsoft/tsdoc-config': 0.18.1
+      '@rushstack/node-core-library': 5.23.1(@types/node@18.19.62)
     transitivePeerDependencies:
       - '@types/node'
     optional: true
 
-  '@microsoft/api-extractor-model@7.30.7(@types/node@18.19.62)':
+  '@microsoft/api-extractor@7.58.9(@types/node@18.19.118)':
     dependencies:
-      '@microsoft/tsdoc': 0.15.1
-      '@microsoft/tsdoc-config': 0.17.1
-      '@rushstack/node-core-library': 5.14.0(@types/node@18.19.62)
-    transitivePeerDependencies:
-      - '@types/node'
-    optional: true
-
-  '@microsoft/api-extractor@7.52.10(@types/node@18.19.118)':
-    dependencies:
-      '@microsoft/api-extractor-model': 7.30.7(@types/node@18.19.118)
-      '@microsoft/tsdoc': 0.15.1
-      '@microsoft/tsdoc-config': 0.17.1
-      '@rushstack/node-core-library': 5.14.0(@types/node@18.19.118)
-      '@rushstack/rig-package': 0.5.3
-      '@rushstack/terminal': 0.15.4(@types/node@18.19.118)
-      '@rushstack/ts-command-line': 5.0.2(@types/node@18.19.118)
-      lodash: 4.17.23
-      minimatch: 10.0.3
+      '@microsoft/api-extractor-model': 7.33.8(@types/node@18.19.118)
+      '@microsoft/tsdoc': 0.16.0
+      '@microsoft/tsdoc-config': 0.18.1
+      '@rushstack/node-core-library': 5.23.1(@types/node@18.19.118)
+      '@rushstack/rig-package': 0.7.3
+      '@rushstack/terminal': 0.24.0(@types/node@18.19.118)
+      '@rushstack/ts-command-line': 5.3.10(@types/node@18.19.118)
+      diff: 8.0.4
+      minimatch: 10.2.3
       resolve: 1.22.11
-      semver: 7.5.4
+      semver: 7.7.4
       source-map: 0.6.1
-      typescript: 5.8.2
+      typescript: 5.9.3
     transitivePeerDependencies:
       - '@types/node'
     optional: true
 
-  '@microsoft/api-extractor@7.52.10(@types/node@18.19.130)':
+  '@microsoft/api-extractor@7.58.9(@types/node@18.19.130)':
     dependencies:
-      '@microsoft/api-extractor-model': 7.30.7(@types/node@18.19.130)
-      '@microsoft/tsdoc': 0.15.1
-      '@microsoft/tsdoc-config': 0.17.1
-      '@rushstack/node-core-library': 5.14.0(@types/node@18.19.130)
-      '@rushstack/rig-package': 0.5.3
-      '@rushstack/terminal': 0.15.4(@types/node@18.19.130)
-      '@rushstack/ts-command-line': 5.0.2(@types/node@18.19.130)
-      lodash: 4.17.23
-      minimatch: 10.0.3
+      '@microsoft/api-extractor-model': 7.33.8(@types/node@18.19.130)
+      '@microsoft/tsdoc': 0.16.0
+      '@microsoft/tsdoc-config': 0.18.1
+      '@rushstack/node-core-library': 5.23.1(@types/node@18.19.130)
+      '@rushstack/rig-package': 0.7.3
+      '@rushstack/terminal': 0.24.0(@types/node@18.19.130)
+      '@rushstack/ts-command-line': 5.3.10(@types/node@18.19.130)
+      diff: 8.0.4
+      minimatch: 10.2.3
       resolve: 1.22.11
-      semver: 7.5.4
+      semver: 7.7.4
       source-map: 0.6.1
-      typescript: 5.8.2
+      typescript: 5.9.3
     transitivePeerDependencies:
       - '@types/node'
-    optional: true
 
-  '@microsoft/api-extractor@7.52.10(@types/node@18.19.62)':
+  '@microsoft/api-extractor@7.58.9(@types/node@18.19.62)':
     dependencies:
-      '@microsoft/api-extractor-model': 7.30.7(@types/node@18.19.62)
-      '@microsoft/tsdoc': 0.15.1
-      '@microsoft/tsdoc-config': 0.17.1
-      '@rushstack/node-core-library': 5.14.0(@types/node@18.19.62)
-      '@rushstack/rig-package': 0.5.3
-      '@rushstack/terminal': 0.15.4(@types/node@18.19.62)
-      '@rushstack/ts-command-line': 5.0.2(@types/node@18.19.62)
-      lodash: 4.17.23
-      minimatch: 10.0.3
+      '@microsoft/api-extractor-model': 7.33.8(@types/node@18.19.62)
+      '@microsoft/tsdoc': 0.16.0
+      '@microsoft/tsdoc-config': 0.18.1
+      '@rushstack/node-core-library': 5.23.1(@types/node@18.19.62)
+      '@rushstack/rig-package': 0.7.3
+      '@rushstack/terminal': 0.24.0(@types/node@18.19.62)
+      '@rushstack/ts-command-line': 5.3.10(@types/node@18.19.62)
+      diff: 8.0.4
+      minimatch: 10.2.3
       resolve: 1.22.11
-      semver: 7.5.4
+      semver: 7.7.4
       source-map: 0.6.1
-      typescript: 5.8.2
+      typescript: 5.9.3
     transitivePeerDependencies:
       - '@types/node'
     optional: true
 
-  '@microsoft/tsdoc-config@0.17.1':
+  '@microsoft/tsdoc-config@0.18.1':
     dependencies:
-      '@microsoft/tsdoc': 0.15.1
-      ajv: 8.12.0
+      '@microsoft/tsdoc': 0.16.0
+      ajv: 8.18.0
       jju: 1.4.0
       resolve: 1.22.11
-    optional: true
 
-  '@microsoft/tsdoc@0.15.1':
-    optional: true
+  '@microsoft/tsdoc@0.16.0': {}
 
   '@module-federation/error-codes@0.21.6': {}
 
@@ -14361,9 +14370,9 @@ snapshots:
     transitivePeerDependencies:
       - webpack-hot-middleware
 
-  '@rsbuild/plugin-react@2.1.0(@rsbuild/core@2.1.8(core-js@3.47.0))(@rspack/core@2.1.6(@swc/helpers@0.5.23))':
+  '@rsbuild/plugin-react@2.1.0(@rsbuild/core@2.1.8(core-js@3.47.0))(@rspack/core@2.1.6)':
     dependencies:
-      '@rspack/plugin-react-refresh': 2.0.2(@rspack/core@2.1.6(@swc/helpers@0.5.23))(react-refresh@0.18.0)
+      '@rspack/plugin-react-refresh': 2.0.2(@rspack/core@2.1.6)(react-refresh@0.18.0)
       react-refresh: 0.18.0
     optionalDependencies:
       '@rsbuild/core': 2.1.8(core-js@3.47.0)
@@ -14527,32 +14536,32 @@ snapshots:
       - '@rspack/core'
       - webpack
 
-  '@rslib/core@0.18.3(@microsoft/api-extractor@7.52.10(@types/node@18.19.118))(typescript@5.8.3)':
+  '@rslib/core@0.18.3(@microsoft/api-extractor@7.58.9(@types/node@18.19.118))(typescript@5.8.3)':
     dependencies:
       '@rsbuild/core': 1.6.15
-      rsbuild-plugin-dts: 0.18.3(@microsoft/api-extractor@7.52.10(@types/node@18.19.118))(@rsbuild/core@1.6.15)(typescript@5.8.3)
+      rsbuild-plugin-dts: 0.18.3(@microsoft/api-extractor@7.58.9(@types/node@18.19.118))(@rsbuild/core@1.6.15)(typescript@5.8.3)
     optionalDependencies:
-      '@microsoft/api-extractor': 7.52.10(@types/node@18.19.118)
+      '@microsoft/api-extractor': 7.58.9(@types/node@18.19.118)
       typescript: 5.8.3
     transitivePeerDependencies:
       - '@typescript/native-preview'
 
-  '@rslib/core@0.18.3(@microsoft/api-extractor@7.52.10(@types/node@18.19.130))(typescript@5.8.3)':
+  '@rslib/core@0.18.3(@microsoft/api-extractor@7.58.9(@types/node@18.19.130))(typescript@5.8.3)':
     dependencies:
       '@rsbuild/core': 1.6.15
-      rsbuild-plugin-dts: 0.18.3(@microsoft/api-extractor@7.52.10(@types/node@18.19.130))(@rsbuild/core@1.6.15)(typescript@5.8.3)
+      rsbuild-plugin-dts: 0.18.3(@microsoft/api-extractor@7.58.9(@types/node@18.19.130))(@rsbuild/core@1.6.15)(typescript@5.8.3)
     optionalDependencies:
-      '@microsoft/api-extractor': 7.52.10(@types/node@18.19.130)
+      '@microsoft/api-extractor': 7.58.9(@types/node@18.19.130)
       typescript: 5.8.3
     transitivePeerDependencies:
       - '@typescript/native-preview'
 
-  '@rslib/core@0.18.3(@microsoft/api-extractor@7.52.10(@types/node@18.19.62))(typescript@5.8.3)':
+  '@rslib/core@0.18.3(@microsoft/api-extractor@7.58.9(@types/node@18.19.62))(typescript@5.8.3)':
     dependencies:
       '@rsbuild/core': 1.6.15
-      rsbuild-plugin-dts: 0.18.3(@microsoft/api-extractor@7.52.10(@types/node@18.19.62))(@rsbuild/core@1.6.15)(typescript@5.8.3)
+      rsbuild-plugin-dts: 0.18.3(@microsoft/api-extractor@7.58.9(@types/node@18.19.62))(@rsbuild/core@1.6.15)(typescript@5.8.3)
     optionalDependencies:
-      '@microsoft/api-extractor': 7.52.10(@types/node@18.19.62)
+      '@microsoft/api-extractor': 7.58.9(@types/node@18.19.62)
       typescript: 5.8.3
     transitivePeerDependencies:
       - '@typescript/native-preview'
@@ -14696,18 +14705,18 @@ snapshots:
       error-stack-parser: 2.1.4
       react-refresh: 0.18.0
 
-  '@rspack/plugin-react-refresh@2.0.2(@rspack/core@2.1.6(@swc/helpers@0.5.23))(react-refresh@0.18.0)':
+  '@rspack/plugin-react-refresh@2.0.2(@rspack/core@2.1.6)(react-refresh@0.18.0)':
     dependencies:
       react-refresh: 0.18.0
     optionalDependencies:
       '@rspack/core': 2.1.6(@swc/helpers@0.5.23)
 
-  '@rspress/core@2.0.18(@rspack/core@2.1.6(@swc/helpers@0.5.23))(@types/mdast@4.0.4)(@types/react@19.1.5)(core-js@3.47.0)(micromark-util-types@2.0.2)(micromark@4.0.2)':
+  '@rspress/core@2.0.18(@rspack/core@2.1.6)(@types/mdast@4.0.4)(@types/react@19.1.5)(core-js@3.47.0)(micromark-util-types@2.0.2)(micromark@4.0.2)':
     dependencies:
       '@mdx-js/mdx': 3.1.1
       '@mdx-js/react': 3.1.1(@types/react@19.1.5)(react@19.2.8)
       '@rsbuild/core': 2.1.8(core-js@3.47.0)
-      '@rsbuild/plugin-react': 2.1.0(@rsbuild/core@2.1.8(core-js@3.47.0))(@rspack/core@2.1.6(@swc/helpers@0.5.23))
+      '@rsbuild/plugin-react': 2.1.0(@rsbuild/core@2.1.8(core-js@3.47.0))(@rspack/core@2.1.6)
       '@rspress/shared': 2.0.18(core-js@3.47.0)
       '@shikijs/rehype': 4.3.1
       '@types/unist': 3.0.3
@@ -14752,13 +14761,13 @@ snapshots:
       - micromark-util-types
       - supports-color
 
-  '@rspress/plugin-client-redirects@2.0.18(@rspress/core@2.0.18(@rspack/core@2.1.6(@swc/helpers@0.5.23))(@types/mdast@4.0.4)(@types/react@19.1.5)(core-js@3.47.0)(micromark-util-types@2.0.2)(micromark@4.0.2))':
+  '@rspress/plugin-client-redirects@2.0.18(@rspress/core@2.0.18(@rspack/core@2.1.6)(@types/mdast@4.0.4)(@types/react@19.1.5)(core-js@3.47.0)(micromark-util-types@2.0.2)(micromark@4.0.2))':
     dependencies:
-      '@rspress/core': 2.0.18(@rspack/core@2.1.6(@swc/helpers@0.5.23))(@types/mdast@4.0.4)(@types/react@19.1.5)(core-js@3.47.0)(micromark-util-types@2.0.2)(micromark@4.0.2)
+      '@rspress/core': 2.0.18(@rspack/core@2.1.6)(@types/mdast@4.0.4)(@types/react@19.1.5)(core-js@3.47.0)(micromark-util-types@2.0.2)(micromark@4.0.2)
 
-  '@rspress/plugin-llms@2.0.18(@rspress/core@2.0.18(@rspack/core@2.1.6(@swc/helpers@0.5.23))(@types/mdast@4.0.4)(@types/react@19.1.5)(core-js@3.47.0)(micromark-util-types@2.0.2)(micromark@4.0.2))':
+  '@rspress/plugin-llms@2.0.18(@rspress/core@2.0.18(@rspack/core@2.1.6)(@types/mdast@4.0.4)(@types/react@19.1.5)(core-js@3.47.0)(micromark-util-types@2.0.2)(micromark@4.0.2))':
     dependencies:
-      '@rspress/core': 2.0.18(@rspack/core@2.1.6(@swc/helpers@0.5.23))(@types/mdast@4.0.4)(@types/react@19.1.5)(core-js@3.47.0)(micromark-util-types@2.0.2)(micromark@4.0.2)
+      '@rspress/core': 2.0.18(@rspack/core@2.1.6)(@types/mdast@4.0.4)(@types/react@19.1.5)(core-js@3.47.0)(micromark-util-types@2.0.2)(micromark@4.0.2)
       remark-mdx: 3.1.1
       remark-parse: 11.0.0
       remark-stringify: 11.0.0
@@ -14767,9 +14776,9 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@rspress/plugin-sitemap@2.0.18(@rspress/core@2.0.18(@rspack/core@2.1.6(@swc/helpers@0.5.23))(@types/mdast@4.0.4)(@types/react@19.1.5)(core-js@3.47.0)(micromark-util-types@2.0.2)(micromark@4.0.2))':
+  '@rspress/plugin-sitemap@2.0.18(@rspress/core@2.0.18(@rspack/core@2.1.6)(@types/mdast@4.0.4)(@types/react@19.1.5)(core-js@3.47.0)(micromark-util-types@2.0.2)(micromark@4.0.2))':
     dependencies:
-      '@rspress/core': 2.0.18(@rspack/core@2.1.6(@swc/helpers@0.5.23))(@types/mdast@4.0.4)(@types/react@19.1.5)(core-js@3.47.0)(micromark-util-types@2.0.2)(micromark@4.0.2)
+      '@rspress/core': 2.0.18(@rspack/core@2.1.6)(@types/mdast@4.0.4)(@types/react@19.1.5)(core-js@3.47.0)(micromark-util-types@2.0.2)(micromark@4.0.2)
 
   '@rspress/shared@2.0.18(core-js@3.47.0)':
     dependencies:
@@ -14801,81 +14810,95 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@rushstack/node-core-library@5.14.0(@types/node@18.19.118)':
+  '@rushstack/node-core-library@5.23.1(@types/node@18.19.118)':
     dependencies:
-      ajv: 8.13.0
-      ajv-draft-04: 1.0.0(ajv@8.13.0)
-      ajv-formats: 3.0.1(ajv@8.13.0)
+      ajv: 8.18.0
+      ajv-draft-04: 1.0.0(ajv@8.18.0)
+      ajv-formats: 3.0.1(ajv@8.18.0)
       fs-extra: 11.3.4
       import-lazy: 4.0.0
       jju: 1.4.0
       resolve: 1.22.11
-      semver: 7.5.4
+      semver: 7.7.4
     optionalDependencies:
       '@types/node': 18.19.118
     optional: true
 
-  '@rushstack/node-core-library@5.14.0(@types/node@18.19.130)':
+  '@rushstack/node-core-library@5.23.1(@types/node@18.19.130)':
     dependencies:
-      ajv: 8.13.0
-      ajv-draft-04: 1.0.0(ajv@8.13.0)
-      ajv-formats: 3.0.1(ajv@8.13.0)
+      ajv: 8.18.0
+      ajv-draft-04: 1.0.0(ajv@8.18.0)
+      ajv-formats: 3.0.1(ajv@8.18.0)
       fs-extra: 11.3.4
       import-lazy: 4.0.0
       jju: 1.4.0
       resolve: 1.22.11
-      semver: 7.5.4
+      semver: 7.7.4
     optionalDependencies:
       '@types/node': 18.19.130
-    optional: true
 
-  '@rushstack/node-core-library@5.14.0(@types/node@18.19.62)':
+  '@rushstack/node-core-library@5.23.1(@types/node@18.19.62)':
     dependencies:
-      ajv: 8.13.0
-      ajv-draft-04: 1.0.0(ajv@8.13.0)
-      ajv-formats: 3.0.1(ajv@8.13.0)
+      ajv: 8.18.0
+      ajv-draft-04: 1.0.0(ajv@8.18.0)
+      ajv-formats: 3.0.1(ajv@8.18.0)
       fs-extra: 11.3.4
       import-lazy: 4.0.0
       jju: 1.4.0
       resolve: 1.22.11
-      semver: 7.5.4
+      semver: 7.7.4
     optionalDependencies:
       '@types/node': 18.19.62
     optional: true
 
-  '@rushstack/rig-package@0.5.3':
-    dependencies:
-      resolve: 1.22.11
-      strip-json-comments: 3.1.1
+  '@rushstack/problem-matcher@0.2.1(@types/node@18.19.118)':
+    optionalDependencies:
+      '@types/node': 18.19.118
     optional: true
 
-  '@rushstack/terminal@0.15.4(@types/node@18.19.118)':
+  '@rushstack/problem-matcher@0.2.1(@types/node@18.19.130)':
+    optionalDependencies:
+      '@types/node': 18.19.130
+
+  '@rushstack/problem-matcher@0.2.1(@types/node@18.19.62)':
+    optionalDependencies:
+      '@types/node': 18.19.62
+    optional: true
+
+  '@rushstack/rig-package@0.7.3':
     dependencies:
-      '@rushstack/node-core-library': 5.14.0(@types/node@18.19.118)
+      jju: 1.4.0
+      resolve: 1.22.11
+
+  '@rushstack/terminal@0.24.0(@types/node@18.19.118)':
+    dependencies:
+      '@rushstack/node-core-library': 5.23.1(@types/node@18.19.118)
+      '@rushstack/problem-matcher': 0.2.1(@types/node@18.19.118)
       supports-color: 8.1.1
     optionalDependencies:
       '@types/node': 18.19.118
     optional: true
 
-  '@rushstack/terminal@0.15.4(@types/node@18.19.130)':
+  '@rushstack/terminal@0.24.0(@types/node@18.19.130)':
     dependencies:
-      '@rushstack/node-core-library': 5.14.0(@types/node@18.19.130)
+      '@rushstack/node-core-library': 5.23.1(@types/node@18.19.130)
+      '@rushstack/problem-matcher': 0.2.1(@types/node@18.19.130)
       supports-color: 8.1.1
     optionalDependencies:
       '@types/node': 18.19.130
-    optional: true
 
-  '@rushstack/terminal@0.15.4(@types/node@18.19.62)':
+  '@rushstack/terminal@0.24.0(@types/node@18.19.62)':
     dependencies:
-      '@rushstack/node-core-library': 5.14.0(@types/node@18.19.62)
+      '@rushstack/node-core-library': 5.23.1(@types/node@18.19.62)
+      '@rushstack/problem-matcher': 0.2.1(@types/node@18.19.62)
       supports-color: 8.1.1
     optionalDependencies:
       '@types/node': 18.19.62
     optional: true
 
-  '@rushstack/ts-command-line@5.0.2(@types/node@18.19.118)':
+  '@rushstack/ts-command-line@5.3.10(@types/node@18.19.118)':
     dependencies:
-      '@rushstack/terminal': 0.15.4(@types/node@18.19.118)
+      '@rushstack/terminal': 0.24.0(@types/node@18.19.118)
       '@types/argparse': 1.0.38
       argparse: 1.0.10
       string-argv: 0.3.2
@@ -14883,19 +14906,18 @@ snapshots:
       - '@types/node'
     optional: true
 
-  '@rushstack/ts-command-line@5.0.2(@types/node@18.19.130)':
+  '@rushstack/ts-command-line@5.3.10(@types/node@18.19.130)':
     dependencies:
-      '@rushstack/terminal': 0.15.4(@types/node@18.19.130)
+      '@rushstack/terminal': 0.24.0(@types/node@18.19.130)
       '@types/argparse': 1.0.38
       argparse: 1.0.10
       string-argv: 0.3.2
     transitivePeerDependencies:
       - '@types/node'
-    optional: true
 
-  '@rushstack/ts-command-line@5.0.2(@types/node@18.19.62)':
+  '@rushstack/ts-command-line@5.3.10(@types/node@18.19.62)':
     dependencies:
-      '@rushstack/terminal': 0.15.4(@types/node@18.19.62)
+      '@rushstack/terminal': 0.24.0(@types/node@18.19.62)
       '@types/argparse': 1.0.38
       argparse: 1.0.10
       string-argv: 0.3.2
@@ -15153,8 +15175,7 @@ snapshots:
     dependencies:
       tslib: 2.8.1
 
-  '@types/argparse@1.0.38':
-    optional: true
+  '@types/argparse@1.0.38': {}
 
   '@types/body-parser@1.19.5':
     dependencies:
@@ -15755,19 +15776,17 @@ snapshots:
       clean-stack: 2.2.0
       indent-string: 4.0.0
 
-  ajv-draft-04@1.0.0(ajv@8.13.0):
+  ajv-draft-04@1.0.0(ajv@8.18.0):
     optionalDependencies:
-      ajv: 8.13.0
-    optional: true
+      ajv: 8.18.0
 
   ajv-formats@2.1.1(ajv@8.18.0):
     optionalDependencies:
       ajv: 8.18.0
 
-  ajv-formats@3.0.1(ajv@8.13.0):
+  ajv-formats@3.0.1(ajv@8.18.0):
     optionalDependencies:
-      ajv: 8.13.0
-    optional: true
+      ajv: 8.18.0
 
   ajv-keywords@3.5.2(ajv@6.12.6):
     dependencies:
@@ -15784,22 +15803,6 @@ snapshots:
       fast-json-stable-stringify: 2.1.0
       json-schema-traverse: 0.4.1
       uri-js: 4.4.1
-
-  ajv@8.12.0:
-    dependencies:
-      fast-deep-equal: 3.1.3
-      json-schema-traverse: 1.0.0
-      require-from-string: 2.0.2
-      uri-js: 4.4.1
-    optional: true
-
-  ajv@8.13.0:
-    dependencies:
-      fast-deep-equal: 3.1.3
-      json-schema-traverse: 1.0.0
-      require-from-string: 2.0.2
-      uri-js: 4.4.1
-    optional: true
 
   ajv@8.17.1:
     dependencies:
@@ -17307,6 +17310,8 @@ snapshots:
   devtools-protocol@0.0.1380148: {}
 
   devtools-protocol@0.0.1425554: {}
+
+  diff@8.0.4: {}
 
   diffie-hellman@5.0.3:
     dependencies:
@@ -18989,8 +18994,7 @@ snapshots:
       parent-module: 1.0.1
       resolve-from: 4.0.0
 
-  import-lazy@4.0.0:
-    optional: true
+  import-lazy@4.0.0: {}
 
   import-meta-resolve@4.2.0: {}
 
@@ -20445,6 +20449,10 @@ snapshots:
   minimatch@10.0.3:
     dependencies:
       '@isaacs/brace-expansion': 5.0.1
+
+  minimatch@10.2.3:
+    dependencies:
+      brace-expansion: 5.0.5
 
   minimatch@10.2.5:
     dependencies:
@@ -22194,28 +22202,28 @@ snapshots:
       '@rollup/rollup-win32-x64-msvc': 4.24.3
       fsevents: 2.3.3
 
-  rsbuild-plugin-dts@0.18.3(@microsoft/api-extractor@7.52.10(@types/node@18.19.118))(@rsbuild/core@1.6.15)(typescript@5.8.3):
+  rsbuild-plugin-dts@0.18.3(@microsoft/api-extractor@7.58.9(@types/node@18.19.118))(@rsbuild/core@1.6.15)(typescript@5.8.3):
     dependencies:
       '@ast-grep/napi': 0.37.0
       '@rsbuild/core': 1.6.15
     optionalDependencies:
-      '@microsoft/api-extractor': 7.52.10(@types/node@18.19.118)
+      '@microsoft/api-extractor': 7.58.9(@types/node@18.19.118)
       typescript: 5.8.3
 
-  rsbuild-plugin-dts@0.18.3(@microsoft/api-extractor@7.52.10(@types/node@18.19.130))(@rsbuild/core@1.6.15)(typescript@5.8.3):
+  rsbuild-plugin-dts@0.18.3(@microsoft/api-extractor@7.58.9(@types/node@18.19.130))(@rsbuild/core@1.6.15)(typescript@5.8.3):
     dependencies:
       '@ast-grep/napi': 0.37.0
       '@rsbuild/core': 1.6.15
     optionalDependencies:
-      '@microsoft/api-extractor': 7.52.10(@types/node@18.19.130)
+      '@microsoft/api-extractor': 7.58.9(@types/node@18.19.130)
       typescript: 5.8.3
 
-  rsbuild-plugin-dts@0.18.3(@microsoft/api-extractor@7.52.10(@types/node@18.19.62))(@rsbuild/core@1.6.15)(typescript@5.8.3):
+  rsbuild-plugin-dts@0.18.3(@microsoft/api-extractor@7.58.9(@types/node@18.19.62))(@rsbuild/core@1.6.15)(typescript@5.8.3):
     dependencies:
       '@ast-grep/napi': 0.37.0
       '@rsbuild/core': 1.6.15
     optionalDependencies:
-      '@microsoft/api-extractor': 7.52.10(@types/node@18.19.62)
+      '@microsoft/api-extractor': 7.58.9(@types/node@18.19.62)
       typescript: 5.8.3
 
   rsbuild-plugin-workspace-dev@0.0.1(@rsbuild/core@1.6.15):
@@ -22413,16 +22421,13 @@ snapshots:
     dependencies:
       lru-cache: 6.0.0
 
-  semver@7.5.4:
-    dependencies:
-      lru-cache: 6.0.0
-    optional: true
-
   semver@7.7.1: {}
 
   semver@7.7.2: {}
 
   semver@7.7.3: {}
+
+  semver@7.7.4: {}
 
   send@0.19.0:
     dependencies:
@@ -23341,10 +23346,9 @@ snapshots:
 
   typedarray@0.0.6: {}
 
-  typescript@5.8.2:
-    optional: true
-
   typescript@5.8.3: {}
+
+  typescript@5.9.3: {}
 
   typical@4.0.0: {}
 
